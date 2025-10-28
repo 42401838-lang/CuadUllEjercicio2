@@ -15,6 +15,9 @@ public class CuadUIIEjercicio2 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+         System.out.println("Bienvenido al mundo de Java.");
+         System.out.println("Podrás dar solución a muchos problemas.");
+
     }
     
 }
